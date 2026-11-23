@@ -1,0 +1,489 @@
+<!DOCTYPE html>
+<html lang="ms">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Peraduan Mencipta Logo MSS Bahagian Miri</title>
+<meta name="description" content="Peraduan Mencipta Logo Majlis Sukan Sekolah Bahagian Miri. Hadiah wang tunai RM300 dan piala.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{
+  --kuning:#F6B90E; --kuning-2:#FFD65A; --merah:#C7202F; --merah-2:#8E1420;
+  --hitam:#141210; --arang:#24201C; --krim:#FBF6EA; --krim-2:#F2EAD6; --kelabu:#6B6459;
+  --trek:#B5442F;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:"Plus Jakarta Sans",system-ui,sans-serif;background:var(--krim);color:var(--hitam);line-height:1.6;-webkit-font-smoothing:antialiased}
+a{color:inherit}
+.wrap{width:min(1120px,92vw);margin-inline:auto}
+.display{font-family:Anton,Impact,sans-serif;font-weight:400;letter-spacing:.01em;line-height:.95;text-transform:uppercase}
+.eyebrow{font-size:.78rem;font-weight:800;letter-spacing:.18em;text-transform:uppercase}
+
+/* Nav */
+nav{position:sticky;top:0;z-index:50;background:rgba(20,18,16,.92);backdrop-filter:blur(8px);color:var(--krim)}
+nav .wrap{display:flex;align-items:center;justify-content:space-between;height:60px;gap:1rem}
+.brand{display:flex;align-items:center;gap:.6rem;text-decoration:none;font-weight:800;letter-spacing:.04em}
+.brand .dot{width:12px;height:12px;border-radius:50%;background:var(--kuning);box-shadow:16px 0 0 var(--merah)}
+.brand span{margin-left:18px}
+nav ul{display:flex;gap:1.4rem;list-style:none;font-size:.9rem;font-weight:600}
+nav ul a{text-decoration:none;opacity:.8}
+nav ul a:hover{opacity:1;color:var(--kuning)}
+.btn{display:inline-flex;align-items:center;gap:.5rem;padding:.85rem 1.4rem;border-radius:999px;font-weight:800;text-decoration:none;border:2px solid transparent;transition:transform .15s,background .15s;cursor:pointer;font-size:.95rem}
+.btn:hover{transform:translateY(-2px)}
+.btn-kuning{background:var(--kuning);color:var(--hitam)}
+.btn-kuning:hover{background:var(--kuning-2)}
+.btn-garis{border-color:currentColor}
+.btn-sm{padding:.5rem 1rem;font-size:.85rem}
+@media (max-width:820px){nav ul{display:none}}
+
+/* Hero */
+.hero{position:relative;overflow:hidden;background:var(--hitam);color:var(--krim);padding:5rem 0 0}
+.hero::before{content:"";position:absolute;inset:0;background:
+  radial-gradient(60% 70% at 85% 30%,rgba(246,185,14,.28),transparent 60%),
+  radial-gradient(50% 60% at 0% 100%,rgba(199,32,47,.35),transparent 60%)}
+.hero .wrap{position:relative;display:grid;grid-template-columns:1.25fr .9fr;gap:3rem;align-items:center}
+@media (max-width:860px){.hero{padding-top:3rem}.hero .wrap{grid-template-columns:1fr;gap:2rem}.prize{width:min(300px,78vw)}}
+.hero .eyebrow{color:var(--kuning)}
+.hero h1{font-size:clamp(3rem,8.2vw,6.6rem);margin:.8rem 0 1.2rem}
+.hero h1 em{font-style:normal;color:var(--kuning)}
+.hero h1 .r{color:var(--merah);-webkit-text-stroke:0}
+.hero p.lead{font-size:1.12rem;max-width:34rem;opacity:.85}
+.hero .ctas{display:flex;gap:.8rem;flex-wrap:wrap;margin:2rem 0 2.6rem}
+.countdown{display:flex;gap:.6rem;flex-wrap:wrap}
+.countdown div{background:rgba(251,246,234,.07);border:1px solid rgba(251,246,234,.14);border-radius:14px;padding:.7rem .9rem;min-width:78px;text-align:center}
+.countdown b{display:block;font-family:Anton,sans-serif;font-size:2rem;font-weight:400;line-height:1;color:var(--kuning)}
+.countdown small{font-size:.7rem;letter-spacing:.12em;text-transform:uppercase;opacity:.7}
+.cd-label{font-size:.85rem;opacity:.7;margin-bottom:.6rem}
+
+/* Prize medallion */
+.prize{position:relative;justify-self:center;width:min(380px,80vw);aspect-ratio:1}
+.prize svg{width:100%;height:100%}
+.prize .tag{position:absolute;left:50%;bottom:4%;transform:translateX(-50%) rotate(-4deg);background:var(--merah);color:#fff;padding:.55rem 1.1rem;border-radius:8px;font-weight:800;white-space:nowrap;box-shadow:0 10px 30px rgba(0,0,0,.35)}
+
+/* running track band */
+.track{position:relative;height:74px;margin-top:4rem;background:var(--trek);overflow:hidden}
+.track::before{content:"";position:absolute;inset:0;background:repeating-linear-gradient(180deg,transparent 0 16px,rgba(255,255,255,.85) 16px 18px)}
+.track .lanes{position:absolute;inset:0;display:flex;align-items:center;gap:3rem;white-space:nowrap;animation:lari 28s linear infinite;font-family:Anton,sans-serif;font-size:1.6rem;color:var(--krim);text-transform:uppercase;letter-spacing:.06em}
+.track .lanes span{background:var(--trek);padding:0 .8rem}
+@keyframes lari{from{transform:translateX(0)}to{transform:translateX(-50%)}}
+@media (prefers-reduced-motion:reduce){.track .lanes{animation:none}}
+
+/* Sections */
+section{padding:5.5rem 0}
+.sec-head{display:flex;align-items:end;justify-content:space-between;gap:2rem;margin-bottom:2.6rem;flex-wrap:wrap}
+.sec-head h2{font-size:clamp(2.2rem,5vw,3.6rem)}
+.sec-head .eyebrow{color:var(--merah);display:block;margin-bottom:.5rem}
+.sec-head p{max-width:30rem;color:var(--kelabu)}
+.num{font-family:Anton,sans-serif;color:var(--kuning);-webkit-text-stroke:1.5px var(--hitam)}
+
+/* About */
+.about-grid{display:grid;grid-template-columns:1fr 1fr;gap:3rem;align-items:start}
+.about-grid p+p{margin-top:1rem}
+.tema{background:var(--hitam);color:var(--krim);border-radius:24px;padding:2rem;position:relative;overflow:hidden}
+.tema::after{content:"";position:absolute;right:-40px;top:-40px;width:160px;height:160px;border-radius:50%;border:22px solid var(--kuning);opacity:.9}
+.tema .eyebrow{color:var(--kuning)}
+.tema h3{font-family:Anton,sans-serif;font-weight:400;font-size:2rem;text-transform:uppercase;margin:.4rem 0 1rem;max-width:80%}
+.tema ul{list-style:none;display:grid;gap:.6rem;position:relative;z-index:1;padding-right:2.5rem}
+.tema li{display:flex;gap:.6rem}
+.tema li::before{content:"";flex:0 0 10px;height:10px;margin-top:.55rem;border-radius:50%;background:var(--merah)}
+
+/* Prize cards */
+.hadiah{background:var(--krim-2)}
+.prize-grid{display:grid;grid-template-columns:1.2fr 1fr 1fr;gap:1.2rem}
+.pcard{background:#fff;border-radius:22px;padding:2rem;border:2px solid var(--hitam);box-shadow:8px 8px 0 var(--hitam)}
+.pcard.utama{background:var(--kuning)}
+.pcard .big{font-family:Anton,sans-serif;font-size:clamp(3.4rem,7vw,5rem);line-height:1}
+.pcard h3{font-size:1.1rem;margin:.6rem 0 .3rem}
+.pcard p{color:var(--arang);font-size:.95rem}
+@media (max-width:900px){.prize-grid,.about-grid{grid-template-columns:1fr}}
+
+/* Rules */
+.rules{counter-reset:r;display:grid;grid-template-columns:repeat(2,1fr);gap:1rem 2.5rem}
+.rules li{list-style:none;counter-increment:r;display:grid;grid-template-columns:52px 1fr;gap:1rem;padding:1.1rem 0;border-top:2px solid var(--hitam)}
+.rules li::before{content:counter(r,decimal-leading-zero);font-family:Anton,sans-serif;font-size:1.8rem;line-height:1;color:var(--merah)}
+.rules b{display:block}
+.rules span{color:var(--kelabu);font-size:.95rem}
+@media (max-width:760px){.rules{grid-template-columns:1fr}}
+
+/* Criteria */
+.kriteria{background:var(--hitam);color:var(--krim)}
+.kriteria .sec-head p{color:rgba(251,246,234,.7)}
+.kriteria .sec-head .eyebrow{color:var(--kuning)}
+.bars{display:grid;gap:1.3rem}
+.bar-row{display:grid;grid-template-columns:240px 1fr 64px;gap:1.2rem;align-items:center}
+.bar-row .lbl b{display:block}
+.bar-row .lbl small{opacity:.65}
+.bar{height:16px;background:rgba(251,246,234,.1);border-radius:99px;overflow:hidden}
+.bar i{display:block;height:100%;width:0;background:linear-gradient(90deg,var(--merah),var(--kuning));border-radius:99px;transition:width 1.2s cubic-bezier(.2,.7,.2,1)}
+.bar-row .pct{font-family:Anton,sans-serif;font-size:1.6rem;text-align:right;color:var(--kuning)}
+@media (max-width:700px){.bar-row{grid-template-columns:1fr 56px}.bar-row .bar{grid-column:1/-1;grid-row:2}}
+
+/* Timeline */
+.timeline{display:grid;grid-template-columns:repeat(4,1fr);gap:0;position:relative}
+.timeline::before{content:"";position:absolute;left:0;right:0;top:22px;height:4px;background:repeating-linear-gradient(90deg,var(--hitam) 0 14px,transparent 14px 22px)}
+.step{position:relative;padding-right:1.2rem}
+.step .pin{width:48px;height:48px;border-radius:50%;background:var(--krim);border:4px solid var(--hitam);display:grid;place-items:center;font-family:Anton,sans-serif;font-size:1.2rem;position:relative}
+.step.now .pin{background:var(--kuning)}
+.step.tamat .pin{background:var(--merah);color:#fff}
+.step .tarikh{font-family:Anton,sans-serif;font-size:1.5rem;margin:1rem 0 .2rem;text-transform:uppercase}
+.step p{color:var(--kelabu);font-size:.95rem}
+@media (max-width:820px){.timeline{grid-template-columns:1fr;gap:1.6rem}.timeline::before{left:22px;right:auto;top:0;bottom:0;width:4px;height:auto;background:repeating-linear-gradient(180deg,var(--hitam) 0 14px,transparent 14px 22px)}.step{display:grid;grid-template-columns:48px 1fr;gap:0 1rem}.step .tarikh{margin-top:.4rem}.step p{grid-column:2}}
+
+/* Submit */
+.hantar{background:var(--merah);color:#fff;position:relative;overflow:hidden}
+.hantar::before{content:"";position:absolute;inset:auto -10% -60% auto;width:520px;height:520px;border-radius:50%;border:60px solid rgba(255,255,255,.08)}
+.hantar .wrap{position:relative;display:grid;grid-template-columns:1fr 1fr;gap:3rem;align-items:center}
+.hantar h2{font-size:clamp(2.4rem,6vw,4.4rem)}
+.checklist{background:rgba(0,0,0,.18);border-radius:22px;padding:1.8rem}
+.checklist h3{font-size:1rem;letter-spacing:.12em;text-transform:uppercase;margin-bottom:1rem;color:var(--kuning-2)}
+.checklist li{list-style:none;display:flex;gap:.7rem;padding:.55rem 0;border-bottom:1px dashed rgba(255,255,255,.25)}
+.checklist li:last-child{border:0}
+.checklist li::before{content:"✓";font-weight:800;color:var(--kuning-2)}
+.hantar .note{margin-top:1rem;font-size:.85rem;opacity:.85}
+@media (max-width:860px){.hantar .wrap{grid-template-columns:1fr}}
+
+/* FAQ */
+details{border-top:2px solid var(--hitam);padding:1.2rem 0}
+details:last-child{border-bottom:2px solid var(--hitam)}
+summary{cursor:pointer;font-weight:800;font-size:1.08rem;list-style:none;display:flex;justify-content:space-between;gap:1rem}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";font-family:Anton,sans-serif;font-size:1.6rem;line-height:1;color:var(--merah);transition:transform .2s}
+details[open] summary::after{transform:rotate(45deg)}
+details p{margin-top:.7rem;color:var(--kelabu);max-width:52rem}
+
+/* Footer */
+footer{background:var(--hitam);color:rgba(251,246,234,.75);padding:3rem 0 2rem;font-size:.92rem}
+footer .wrap{display:grid;grid-template-columns:1.4fr 1fr;gap:2rem}
+footer h4{color:var(--krim);font-size:.8rem;letter-spacing:.16em;text-transform:uppercase;margin-bottom:.8rem}
+footer .copy{grid-column:1/-1;border-top:1px solid rgba(251,246,234,.12);padding-top:1.4rem;margin-top:1rem;font-size:.8rem}
+@media (max-width:700px){footer .wrap{grid-template-columns:1fr}}
+
+.reveal{opacity:0;transform:translateY(24px);transition:opacity .7s,transform .7s}
+.reveal.in{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){.reveal{opacity:1;transform:none}}
+</style>
+</head>
+<body>
+
+<!-- ===================================================================
+  TETAPAN — ubah maklumat peraduan di sini sahaja.
+=================================================================== -->
+<script>
+const PERADUAN = {
+  tahun: "2027",
+  tarikhBuka:  "2026-11-24",
+  tarikhTutup: "2026-12-31T23:59:00+08:00",   // tarikh & masa tutup penyertaan
+  tarikhKeputusan: "Januari 2027",
+  tarikhHadiah: "Majlis Perasmian Kejohanan MSS Bahagian Miri 2027",
+  pautanBorang: "",          // pautan Google Form penyertaan (kosong = butang dimatikan)
+  hubungiNama: "Urus Setia Peraduan Logo MSS Bahagian Miri",
+  hubungiTel: "",            // contoh: "012-345 6789"
+  hubungiEmel: ""            // contoh: "logo.mssmiri@gmail.com"
+};
+</script>
+
+<nav>
+  <div class="wrap">
+    <a class="brand" href="#"><i class="dot"></i><span>MSS BAHAGIAN MIRI</span></a>
+    <ul>
+      <li><a href="#tentang">Tentang</a></li>
+      <li><a href="#hadiah">Hadiah</a></li>
+      <li><a href="#syarat">Syarat</a></li>
+      <li><a href="#penilaian">Penilaian</a></li>
+      <li><a href="#tarikh">Tarikh</a></li>
+      <li><a href="#soalan">Soalan Lazim</a></li>
+    </ul>
+    <a class="btn btn-kuning btn-sm" href="#hantar">Sertai</a>
+  </div>
+</nav>
+
+<header class="hero">
+  <div class="wrap">
+    <div>
+      <span class="eyebrow">Majlis Sukan Sekolah Bahagian Miri &bull; Peraduan Terbuka</span>
+      <h1 class="display">Cipta <em>Logo</em><br>MSS <span class="r">Miri</span></h1>
+      <p class="lead">Reka identiti visual baharu untuk Majlis Sukan Sekolah Bahagian Miri. Satu logo yang akan dipakai di padang, di jersi dan di setiap kejohanan sekolah di seluruh Bahagian Miri.</p>
+      <div class="ctas">
+        <a class="btn btn-kuning" href="#hantar">Hantar Penyertaan &rarr;</a>
+        <a class="btn btn-garis" href="#syarat">Baca Syarat</a>
+      </div>
+      <div class="cd-label" id="cdLabel">Penyertaan ditutup dalam</div>
+      <div class="countdown" id="countdown">
+        <div><b id="cdH">--</b><small>Hari</small></div>
+        <div><b id="cdJ">--</b><small>Jam</small></div>
+        <div><b id="cdM">--</b><small>Minit</small></div>
+        <div><b id="cdS">--</b><small>Saat</small></div>
+      </div>
+    </div>
+
+    <div class="prize" aria-hidden="true">
+      <svg viewBox="0 0 400 400">
+        <defs>
+          <linearGradient id="emas" x1="0" y1="0" x2="1" y2="1">
+            <stop offset="0" stop-color="#FFE08A"/><stop offset=".5" stop-color="#F6B90E"/><stop offset="1" stop-color="#B57F05"/>
+          </linearGradient>
+        </defs>
+        <circle cx="200" cy="200" r="190" fill="none" stroke="#F6B90E" stroke-width="2" stroke-dasharray="4 10" opacity=".6"/>
+        <circle cx="200" cy="200" r="160" fill="#C7202F"/>
+        <circle cx="200" cy="200" r="160" fill="none" stroke="#141210" stroke-width="10"/>
+        <!-- piala -->
+        <g transform="translate(200 196)">
+          <path d="M-62 -92 H62 V-40 C62 0 34 26 0 26 C-34 26 -62 0 -62 -40 Z" fill="url(#emas)" stroke="#141210" stroke-width="6" stroke-linejoin="round"/>
+          <path d="M-62 -78 C-104 -78 -104 -18 -54 -14" fill="none" stroke="#141210" stroke-width="10" stroke-linecap="round"/>
+          <path d="M62 -78 C104 -78 104 -18 54 -14" fill="none" stroke="#141210" stroke-width="10" stroke-linecap="round"/>
+          <path d="M-62 -78 C-104 -78 -104 -18 -54 -14" fill="none" stroke="#F6B90E" stroke-width="4" stroke-linecap="round"/>
+          <path d="M62 -78 C104 -78 104 -18 54 -14" fill="none" stroke="#F6B90E" stroke-width="4" stroke-linecap="round"/>
+          <rect x="-12" y="24" width="24" height="30" fill="url(#emas)" stroke="#141210" stroke-width="6"/>
+          <rect x="-46" y="52" width="92" height="30" rx="4" fill="#141210"/>
+          <rect x="-34" y="60" width="68" height="14" rx="2" fill="#F6B90E"/>
+          <path d="M0 -70 l9 18 20 3 -14 14 3 20 -18 -9 -18 9 3 -20 -14 -14 20 -3z" fill="#fff" stroke="#141210" stroke-width="4" stroke-linejoin="round"/>
+        </g>
+        <!-- teks melengkung -->
+        <path id="arc" d="M60 200 A140 140 0 0 1 340 200" fill="none"/>
+        <text font-family="Anton,sans-serif" font-size="26" fill="#FBF6EA" letter-spacing="6"><textPath href="#arc" startOffset="50%" text-anchor="middle">JOHAN PERADUAN</textPath></text>
+      </svg>
+      <div class="tag">RM300 TUNAI + PIALA</div>
+    </div>
+  </div>
+
+  <div class="track" aria-hidden="true">
+    <div class="lanes" id="lanes"></div>
+  </div>
+</header>
+
+<main>
+
+<section id="tentang">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <div><span class="eyebrow">01 &mdash; Tentang Peraduan</span><h2 class="display">Satu logo.<br>Satu bahagian.</h2></div>
+      <p>Peraduan ini dianjurkan untuk mencari logo rasmi Majlis Sukan Sekolah (MSS) Bahagian Miri yang mewakili semangat sukan sekolah dan identiti Miri.</p>
+    </div>
+    <div class="about-grid">
+      <div class="reveal">
+        <p>Majlis Sukan Sekolah Bahagian Miri menyelaras kejohanan sukan peringkat bahagian bagi sekolah rendah dan menengah. Logo baharu ini akan digunakan pada bahan rasmi, sijil, bunting, pakaian kontinjen dan media sosial MSS Bahagian Miri.</p>
+        <p>Kami mencari reka bentuk yang ringkas, mudah dikenali dari jauh dan kekal kemas apabila dicetak kecil di atas sijil atau besar di atas kain rentang.</p>
+      </div>
+      <div class="tema reveal">
+        <span class="eyebrow">Cadangan Unsur</span>
+        <h3>Apa yang boleh diterapkan</h3>
+        <ul>
+          <li>Semangat kesukanan, perpaduan dan sportsmanship</li>
+          <li>Identiti Miri dan Sarawak (contoh: bandar raya peranginan, Bukit Kanada, burung kenyalang, motif tempatan)</li>
+          <li>Pergerakan dan tenaga murid sekolah</li>
+          <li>Perkataan &ldquo;MSS BAHAGIAN MIRI&rdquo; atau &ldquo;MSSB MIRI&rdquo;</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="hadiah" class="hadiah">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <div><span class="eyebrow">02 &mdash; Hadiah</span><h2 class="display">Apa yang dimenangi</h2></div>
+      <p>Seorang pemenang (atau satu kumpulan) akan dipilih sebagai johan dan logonya diangkat sebagai logo rasmi.</p>
+    </div>
+    <div class="prize-grid">
+      <div class="pcard utama reveal">
+        <span class="eyebrow">Johan</span>
+        <div class="big">RM300</div>
+        <h3>Wang tunai</h3>
+        <p>Diberikan kepada pencipta logo yang dipilih sebagai logo rasmi MSS Bahagian Miri.</p>
+      </div>
+      <div class="pcard reveal">
+        <span class="eyebrow">Beserta</span>
+        <div class="big">🏆</div>
+        <h3>Piala</h3>
+        <p>Piala johan peraduan untuk disimpan oleh pemenang.</p>
+      </div>
+      <div class="pcard reveal">
+        <span class="eyebrow">Dan</span>
+        <div class="big">★</div>
+        <h3>Pengiktirafan</h3>
+        <p>Nama pencipta diumumkan secara rasmi semasa penyampaian hadiah.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="syarat">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <div><span class="eyebrow">03 &mdash; Syarat Penyertaan</span><h2 class="display">Peraturan</h2></div>
+      <p>Sila baca semua syarat sebelum menghantar. Penyertaan yang tidak mematuhi syarat tidak akan dinilai.</p>
+    </div>
+    <ol class="rules reveal">
+      <li><div><b>Terbuka kepada umum</b><span>Murid, guru, ibu bapa dan orang awam di Bahagian Miri boleh menyertai, secara individu atau berkumpulan (maksimum 3 orang).</span></div></li>
+      <li><div><b>Karya asli</b><span>Reka bentuk mestilah ciptaan sendiri, belum pernah diterbitkan dan tidak meniru logo atau karya pihak lain.</span></div></li>
+      <li><div><b>Format fail</b><span>Hantar dalam PNG atau JPG beresolusi tinggi (sekurang-kurangnya 2000 × 2000 piksel). Fail vektor (AI/SVG/PDF) amat digalakkan.</span></div></li>
+      <li><div><b>Versi warna &amp; hitam putih</b><span>Sertakan satu versi berwarna dan satu versi hitam putih (satu warna).</span></div></li>
+      <li><div><b>Penerangan logo</b><span>Sertakan penerangan ringkas (maksimum 150 patah perkataan) tentang maksud bentuk dan warna yang digunakan.</span></div></li>
+      <li><div><b>Had penyertaan</b><span>Setiap peserta boleh menghantar maksimum 2 reka bentuk.</span></div></li>
+      <li><div><b>Hak milik</b><span>Logo yang menang menjadi hak milik MSS Bahagian Miri dan boleh diubah suai mengikut keperluan rasmi.</span></div></li>
+      <li><div><b>Keputusan muktamad</b><span>Keputusan panel hakim adalah muktamad. Penganjur berhak untuk tidak memilih pemenang jika tiada penyertaan memenuhi piawaian.</span></div></li>
+    </ol>
+  </div>
+</section>
+
+<section id="penilaian" class="kriteria">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <div><span class="eyebrow">04 &mdash; Kriteria Penilaian</span><h2 class="display">Bagaimana dinilai</h2></div>
+      <p>Setiap penyertaan dinilai oleh panel hakim berdasarkan wajaran berikut.</p>
+    </div>
+    <div class="bars">
+      <div class="bar-row"><div class="lbl"><b>Kreativiti &amp; keaslian</b><small>Idea baharu, tidak klise</small></div><div class="bar"><i data-w="30"></i></div><div class="pct">30%</div></div>
+      <div class="bar-row"><div class="lbl"><b>Kesesuaian tema</b><small>Sukan sekolah &amp; identiti Miri</small></div><div class="bar"><i data-w="25"></i></div><div class="pct">25%</div></div>
+      <div class="bar-row"><div class="lbl"><b>Kesan visual</b><small>Warna, komposisi, tipografi</small></div><div class="bar"><i data-w="20"></i></div><div class="pct">20%</div></div>
+      <div class="bar-row"><div class="lbl"><b>Kemudahan penggunaan</b><small>Jelas dalam saiz kecil &amp; satu warna</small></div><div class="bar"><i data-w="15"></i></div><div class="pct">15%</div></div>
+      <div class="bar-row"><div class="lbl"><b>Penerangan logo</b><small>Maksud yang jelas &amp; bermakna</small></div><div class="bar"><i data-w="10"></i></div><div class="pct">10%</div></div>
+    </div>
+  </div>
+</section>
+
+<section id="tarikh">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <div><span class="eyebrow">05 &mdash; Tarikh Penting</span><h2 class="display">Garis masa</h2></div>
+      <p>Tarikh boleh berubah. Sebarang perubahan akan dimaklumkan di laman ini.</p>
+    </div>
+    <div class="timeline reveal" id="timeline"></div>
+  </div>
+</section>
+
+<section id="hantar" class="hantar">
+  <div class="wrap">
+    <div class="reveal">
+      <span class="eyebrow" style="color:var(--kuning-2)">06 &mdash; Hantar Penyertaan</span>
+      <h2 class="display" style="margin:.6rem 0 1.2rem">Sedia untuk bertanding?</h2>
+      <p style="max-width:30rem;opacity:.9">Isi borang penyertaan dalam talian dan muat naik fail logo anda. Anda akan menerima salinan jawapan melalui e-mel sebagai bukti penghantaran.</p>
+      <div style="margin-top:1.8rem">
+        <a class="btn btn-kuning" id="btnBorang" href="#" target="_blank" rel="noopener">Buka Borang Penyertaan &rarr;</a>
+      </div>
+      <p class="note" id="borangNote"></p>
+    </div>
+    <div class="checklist reveal">
+      <h3>Sediakan sebelum mengisi borang</h3>
+      <ul>
+        <li>Nama penuh, sekolah / organisasi &amp; nombor telefon</li>
+        <li>Fail logo berwarna (PNG/JPG, ≥ 2000 px)</li>
+        <li>Fail logo hitam putih</li>
+        <li>Fail vektor (jika ada)</li>
+        <li>Penerangan logo (≤ 150 patah perkataan)</li>
+        <li>Nama ahli kumpulan (jika berkumpulan)</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section id="soalan">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <div><span class="eyebrow">07 &mdash; Soalan Lazim</span><h2 class="display">Ada soalan?</h2></div>
+    </div>
+    <div class="reveal">
+      <details><summary>Bolehkah murid sekolah rendah menyertai?</summary><p>Boleh. Peraduan ini terbuka kepada semua, termasuk murid sekolah rendah dan menengah. Bagi murid, sila isi nama guru atau ibu bapa yang boleh dihubungi.</p></details>
+      <details><summary>Perlukah saya menggunakan perisian reka bentuk khas?</summary><p>Tidak. Anda boleh menggunakan apa-apa aplikasi (Canva, Illustrator, Inkscape, Procreate dan lain-lain) atau melukis dengan tangan dan mengimbasnya dengan jelas. Pastikan resolusi fail mencukupi.</p></details>
+      <details><summary>Bolehkah saya menggunakan imej atau ikon daripada internet?</summary><p>Tidak. Logo mestilah ciptaan asli sepenuhnya. Penggunaan templat, ikon stok atau imej pihak lain akan menyebabkan penyertaan dibatalkan.</p></details>
+      <details><summary>Bagaimana jika pemenang ialah satu kumpulan?</summary><p>Hadiah wang tunai RM300 dan piala akan diberikan kepada kumpulan tersebut dan diagihkan sesama ahli.</p></details>
+      <details><summary>Bilakah keputusan diumumkan?</summary><p id="faqKeputusan">Keputusan akan diumumkan di laman ini dan melalui saluran rasmi MSS Bahagian Miri.</p></details>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <div>
+      <h4>Penganjur</h4>
+      <p><b style="color:var(--krim)">Majlis Sukan Sekolah Bahagian Miri</b><br>Miri, Sarawak</p>
+    </div>
+    <div>
+      <h4>Hubungi</h4>
+      <p id="hubungi"></p>
+    </div>
+    <div class="copy">&copy; <span id="thn"></span> Majlis Sukan Sekolah Bahagian Miri. Laman ini dibina oleh SK Jalan Bintang, Miri.</div>
+  </div>
+</footer>
+
+<script>
+(function(){
+  const P = PERADUAN;
+  const tutup = new Date(P.tarikhTutup);
+  const fmt = d => new Date(d).toLocaleDateString('ms-MY',{day:'numeric',month:'long',year:'numeric'});
+
+  // Kiraan detik
+  const el = id => document.getElementById(id);
+  const pad = n => String(n).padStart(2,'0');
+  function tick(){
+    let ms = tutup - Date.now();
+    if (ms <= 0){
+      el('cdLabel').textContent = 'Penyertaan telah ditutup pada ' + fmt(tutup) + '.';
+      el('countdown').style.display = 'none';
+      return false;
+    }
+    const s = Math.floor(ms/1000);
+    el('cdH').textContent = Math.floor(s/86400);
+    el('cdJ').textContent = pad(Math.floor(s%86400/3600));
+    el('cdM').textContent = pad(Math.floor(s%3600/60));
+    el('cdS').textContent = pad(s%60);
+    return true;
+  }
+  if (tick()) { const t = setInterval(()=>{ if(!tick()) clearInterval(t); },1000); }
+  el('cdLabel').textContent = Date.now() < tutup ? 'Penyertaan ditutup ' + fmt(tutup) + ' — berbaki' : el('cdLabel').textContent;
+
+  // Jalur trek berlari
+  const words = ['Cipta Logo MSS Bahagian Miri','RM300 Tunai + Piala','Terbuka kepada umum','Tarikh tutup ' + fmt(tutup)];
+  const strip = words.map(w=>'<span>'+w+'</span><span>★</span>').join('');
+  el('lanes').innerHTML = strip + strip + strip + strip;
+
+  // Garis masa
+  const now = Date.now();
+  const steps = [
+    {no:1, t:fmt(P.tarikhBuka), d:'Penyertaan dibuka', done: now >= new Date(P.tarikhBuka)},
+    {no:2, t:fmt(tutup), d:'Tarikh tutup penyertaan (' + tutup.toLocaleTimeString('ms-MY',{hour:'numeric',minute:'2-digit'}) + ')', end:true},
+    {no:3, t:P.tarikhKeputusan, d:'Penilaian oleh panel hakim & pengumuman pemenang'},
+    {no:4, t:'Penyampaian', d:'Hadiah disampaikan semasa ' + P.tarikhHadiah}
+  ];
+  el('timeline').innerHTML = steps.map(s =>
+    '<div class="step '+(s.end?'tamat':'')+(s.no===1 && now < tutup ? ' now':'')+'"><div class="pin">'+s.no+'</div><div class="tarikh">'+s.t+'</div><p>'+s.d+'</p></div>'
+  ).join('');
+  el('faqKeputusan').textContent = 'Keputusan dijangka diumumkan pada ' + P.tarikhKeputusan + ' di laman ini dan melalui saluran rasmi MSS Bahagian Miri. Hadiah akan disampaikan semasa ' + P.tarikhHadiah + '.';
+
+  // Borang
+  const b = el('btnBorang');
+  if (now >= tutup){
+    b.textContent = 'Penyertaan telah ditutup'; b.removeAttribute('href'); b.style.opacity = .6; b.style.pointerEvents='none';
+  } else if (P.pautanBorang){
+    b.href = P.pautanBorang;
+    el('borangNote').textContent = 'Borang akan dibuka dalam tab baharu.';
+  } else {
+    b.removeAttribute('href'); b.style.opacity = .6; b.style.pointerEvents='none';
+    b.textContent = 'Borang penyertaan akan dibuka tidak lama lagi';
+  }
+
+  // Hubungi
+  const h = [P.hubungiNama];
+  if (P.hubungiTel) h.push('Tel: <a href="tel:'+P.hubungiTel.replace(/[^0-9+]/g,'')+'">'+P.hubungiTel+'</a>' + ' &middot; <a href="https://wa.me/6'+P.hubungiTel.replace(/[^0-9]/g,'')+'" target="_blank" rel="noopener">WhatsApp</a>');
+  if (P.hubungiEmel) h.push('E-mel: <a href="mailto:'+P.hubungiEmel+'">'+P.hubungiEmel+'</a>');
+  el('hubungi').innerHTML = h.join('<br>');
+  el('thn').textContent = new Date().getFullYear();
+
+  // Animasi muncul
+  const io = new IntersectionObserver(es => es.forEach(e => {
+    if (e.isIntersecting){
+      e.target.classList.add('in');
+      e.target.querySelectorAll('.bar i').forEach(i => i.style.width = i.dataset.w*3.2 + '%');
+      io.unobserve(e.target);
+    }
+  }), {threshold:.15});
+  document.querySelectorAll('.reveal, .bars').forEach(x => io.observe(x));
+})();
+</script>
+</body>
+</html>
