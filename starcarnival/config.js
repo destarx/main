@@ -22,8 +22,8 @@ window.SC_CONFIG = {
 
   vip: {
     prefix: 'Dirasmikan oleh',
-    name: 'Encik Jumari',            // ← tukar kepada nama penuh & gelaran VIP
-    title: 'Tetamu Kehormat',        // ← tukar kepada jawatan VIP
+    name: 'Encik Jumari bin Hashim',
+    title: 'Pegawai Pendidikan Daerah\nPejabat Pendidikan Daerah Miri',   // \n = baris baharu
     photo: 'assets/vip.png'
   },
 
