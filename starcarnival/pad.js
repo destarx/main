@@ -48,7 +48,7 @@ class SigPad {
     SigPad.drawStrokes(g, this.strokes, this.width, this.color);
     g.restore();
   }
-  isEmpty() { return !this.strokes.some(s => s.length > 0) || this.strokes.reduce((n, s) => n + s.length, 0) < 4; }
+  isEmpty() { return !this.strokes.some(s => s.length > 0); }
   clear() { this.strokes = []; this.redraw(); this.onchange && this.onchange(); }
   undo() { this.strokes.pop(); this.redraw(); this.onchange && this.onchange(); }
   // PNG putih, latar lutsinar, dipotong ketat
