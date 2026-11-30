@@ -1,0 +1,50 @@
+@import url('https://fonts.googleapis.com/css2?family=Fredoka:wght@400;500;600;700&family=Poppins:wght@400;600;800&display=swap');
+:root{
+  --navy:#070d33; --navy2:#0d1a5c; --blue:#1d4fd8; --cyan:#3fd6ff; --gold:#ffc83d; --orange:#ff9a3c;
+  --pink:#ff5fa8; --purple:#9b6bff; --ink:#eaf3ff;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{height:100%}
+body{font-family:Poppins,system-ui,sans-serif;color:var(--ink);background:
+  radial-gradient(1200px 700px at 20% -10%,#2b3fd6 0%,transparent 60%),
+  radial-gradient(900px 600px at 110% 110%,#7a2bd6 0%,transparent 55%),
+  linear-gradient(180deg,var(--navy2),var(--navy));overflow:hidden;-webkit-user-select:none;user-select:none}
+.brand{font-family:Fredoka,Poppins,sans-serif;font-weight:700;letter-spacing:.5px}
+.brand .s{color:var(--gold);text-shadow:0 0 18px rgba(255,200,61,.7)}
+.brand .c{color:var(--cyan);text-shadow:0 0 18px rgba(63,214,255,.7)}
+
+/* ---------- halaman tandatangan ---------- */
+.sp{display:flex;flex-direction:column;height:100%;padding:max(14px,2vh) max(14px,2.5vw);gap:12px}
+.sp header{display:flex;align-items:center;gap:16px}
+.sp header img{height:clamp(56px,11vh,120px);border-radius:14px;box-shadow:0 6px 30px rgba(0,0,0,.45),0 0 0 2px rgba(255,255,255,.15)}
+.sp header h1{font-size:clamp(22px,3.6vw,40px);line-height:1.05}
+.sp header p{opacity:.85;font-size:clamp(13px,1.7vw,18px)}
+.sp .namerow{display:flex;gap:10px;align-items:center}
+.sp input{flex:1;font:600 clamp(16px,2vw,22px) Poppins,system-ui,sans-serif;padding:12px 16px;border-radius:14px;border:2px solid rgba(255,255,255,.18);
+  background:rgba(255,255,255,.07);color:#fff;outline:none}
+.sp input:focus{border-color:var(--cyan)}
+.padwrap{position:relative;flex:1;min-height:200px;border-radius:22px;border:2px dashed rgba(255,255,255,.3);
+  background:radial-gradient(circle at 50% 50%,rgba(63,214,255,.10),transparent 70%),rgba(4,8,40,.55);overflow:hidden}
+.padwrap canvas{position:absolute;inset:0;width:100%;height:100%;cursor:crosshair}
+.padwrap .hint{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;flex-direction:column;gap:8px;
+  pointer-events:none;opacity:.45;font:600 clamp(18px,3vw,32px) Fredoka,Poppins,system-ui,sans-serif;transition:opacity .3s}
+.padwrap .hint.hide{opacity:0}
+.padwrap .line{position:absolute;left:8%;right:8%;bottom:26%;border-bottom:2px solid rgba(255,255,255,.18);pointer-events:none}
+.btns{display:flex;gap:12px}
+.btn{font:700 clamp(16px,2.2vw,24px) Fredoka,Poppins,system-ui,sans-serif;border:0;border-radius:16px;padding:16px 22px;color:#fff;cursor:pointer;
+  background:rgba(255,255,255,.1);box-shadow:inset 0 0 0 2px rgba(255,255,255,.15);transition:transform .1s,filter .2s}
+.btn:active{transform:scale(.97)}
+.btn.go{flex:1;background:linear-gradient(90deg,var(--orange),var(--gold));color:#2a1600;box-shadow:0 8px 30px rgba(255,180,60,.45)}
+.btn:disabled{filter:grayscale(1) brightness(.6);pointer-events:none}
+.mode{position:fixed;right:10px;bottom:8px;font-size:11px;opacity:.5}
+.toast{position:fixed;left:50%;top:18px;transform:translateX(-50%);background:#c0262d;color:#fff;padding:10px 18px;border-radius:12px;
+  font-weight:600;display:none;z-index:50;max-width:90vw}
+.thanks{position:fixed;inset:0;display:flex;align-items:center;justify-content:center;flex-direction:column;gap:14px;text-align:center;
+  background:radial-gradient(circle,rgba(13,26,92,.92),rgba(7,13,51,.98));opacity:0;pointer-events:none;transition:opacity .35s;z-index:40;padding:20px}
+.thanks.show{opacity:1;pointer-events:auto}
+.thanks .big{font:700 clamp(34px,6vw,72px) Fredoka,Poppins,system-ui,sans-serif;color:var(--gold);text-shadow:0 0 30px rgba(255,200,61,.6)}
+.thanks .sm{font-size:clamp(16px,2.4vw,26px);opacity:.9}
+.thanks img{max-width:70vw;max-height:30vh;filter:drop-shadow(0 0 12px var(--cyan));animation:fly 1.8s ease-in .5s forwards}
+@keyframes fly{to{transform:translateY(-70vh) scale(.2);opacity:0}}
+.vip .padwrap{border-color:rgba(255,200,61,.55);background:radial-gradient(circle at 50% 50%,rgba(255,200,61,.12),transparent 70%),rgba(4,8,40,.55)}
+.vip .thanks img{filter:drop-shadow(0 0 14px var(--gold))}

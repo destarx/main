@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="ms">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<title>VIP · STAR Carnival</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body class="vip">
+<div class="sp">
+  <header>
+    <img src="assets/poster.jpg" alt="">
+    <div>
+      <h1 class="brand"><span class="s">Perasmian</span> <span class="c">STAR Carnival</span></h1>
+      <p>Sila turunkan tandatangan untuk merasmikan majlis.</p>
+    </div>
+  </header>
+  <div class="namerow"><input id="name" placeholder="Nama VIP" maxlength="40" autocomplete="off"></div>
+  <div class="padwrap">
+    <div class="line"></div>
+    <div class="hint">✍️<span>Tandatangan di sini</span></div>
+    <canvas id="pad"></canvas>
+  </div>
+  <div class="btns">
+    <button class="btn" id="undo">↶ Undur</button>
+    <button class="btn" id="clear">Padam</button>
+    <button class="btn go" id="go">Rasmikan ⭐</button>
+  </div>
+</div>
+<div class="thanks">
+  <img id="thImg" alt="">
+  <div class="big">Majlis Dirasmikan!</div>
+  <div class="sm">Sila lihat skrin utama 🌟</div>
+  <button class="btn" id="again" style="margin-top:30px;font-size:14px;padding:10px 16px;opacity:.6">Tandatangan semula</button>
+</div>
+<div class="toast"></div>
+<div class="mode" id="mode"></div>
+<script>window.SC_IS_VIP = true;</script>
+<script src="../site-config.js"></script>
+<script src="config.js"></script>
+<script src="sc.js"></script>
+<script src="pad.js"></script>
+<script src="signpage.js"></script>
+</body>
+</html>

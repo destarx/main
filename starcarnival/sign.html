@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="ms">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<title>Tandatangan · STAR Carnival</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="sp">
+  <header>
+    <img src="assets/poster.jpg" alt="">
+    <div>
+      <h1 class="brand"><span class="s">STAR</span> <span class="c">Carnival</span> 2026</h1>
+      <p>Turunkan tandatangan anda. Ia akan terbang ke skrin besar! ✨</p>
+    </div>
+  </header>
+  <div class="namerow"><input id="name" placeholder="Nama anda (pilihan)" maxlength="40" autocomplete="off"></div>
+  <div class="padwrap">
+    <div class="line"></div>
+    <div class="hint">✍️<span>Tandatangan di sini</span></div>
+    <canvas id="pad"></canvas>
+  </div>
+  <div class="btns">
+    <button class="btn" id="undo">↶ Undur</button>
+    <button class="btn" id="clear">Padam</button>
+    <button class="btn go" id="go">Hantar ✨</button>
+  </div>
+</div>
+<div class="thanks">
+  <img id="thImg" alt="">
+  <div class="big">Terima kasih!</div>
+  <div class="sm">Lihat tandatangan anda di skrin besar 🌟</div>
+</div>
+<div class="toast"></div>
+<div class="mode" id="mode"></div>
+<script src="../site-config.js"></script>
+<script src="config.js"></script>
+<script src="sc.js"></script>
+<script src="pad.js"></script>
+<script src="signpage.js"></script>
+</body>
+</html>

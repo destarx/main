@@ -104,5 +104,20 @@ service cloud.firestore {
       allow read: if true;
       allow create, update, delete: if isGantiAdmin();
     }
+
+    // ---------- STAR Carnival: dinding tandatangan (starcarnival/) ----------
+    // Terbuka tanpa log masuk untuk tablet majlis. Buang / tukar kepada `if false` selepas majlis.
+    match /starcarnival_sigs/{id} {
+      allow read: if true;
+      allow create: if request.resource.data.keys().hasOnly(['name', 'img', 'ts'])
+        && request.resource.data.img is string && request.resource.data.img.size() < 300000
+        && request.resource.data.name is string && request.resource.data.name.size() <= 40;
+      allow delete: if true;   // butang "Padam SEMUA" di skrin paparan
+    }
+    match /starcarnival_state/{id} {
+      allow read: if true;
+      allow write: if request.resource.data.keys().hasOnly(['phase', 'vipImg', 'vipName', 'ts'])
+        && request.resource.data.phase in ['idle', 'reveal'];
+    }
   }
 }

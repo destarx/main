@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="ms">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>STAR Carnival · Dinding Tandatangan</title>
+<link rel="stylesheet" href="style.css">
+<style>
+  body{overflow:auto}
+  .wrap{max-width:900px;margin:0 auto;padding:28px 18px 50px}
+  .hero{display:flex;gap:20px;align-items:center;flex-wrap:wrap}
+  .hero img{width:min(360px,100%);border-radius:16px;box-shadow:0 10px 40px rgba(0,0,0,.5)}
+  h1{font-size:40px;line-height:1.05}
+  .cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:14px;margin-top:26px}
+  a.card{display:block;text-decoration:none;color:#fff;padding:20px;border-radius:18px;background:rgba(255,255,255,.07);
+    box-shadow:inset 0 0 0 2px rgba(255,255,255,.12);transition:transform .15s,background .15s}
+  a.card:hover{transform:translateY(-3px);background:rgba(255,255,255,.12)}
+  a.card .i{font-size:34px}
+  a.card b{display:block;font:700 22px Fredoka,Poppins,system-ui,sans-serif;margin:6px 0 4px}
+  a.card span{opacity:.8;font-size:14px}
+  .steps{margin-top:28px;background:rgba(0,0,0,.25);border-radius:16px;padding:18px 22px;line-height:1.7;font-size:15px}
+  .steps h3{font:700 20px Fredoka,Poppins,system-ui,sans-serif;color:var(--gold);margin-bottom:6px}
+  .steps kbd{background:rgba(255,255,255,.15);padding:1px 7px;border-radius:5px;font-family:inherit}
+  #m{display:inline-block;margin-top:8px;padding:4px 12px;border-radius:99px;font-size:13px;font-weight:600}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="hero">
+    <img src="assets/poster.jpg" alt="Poster STAR Carnival">
+    <div>
+      <h1 class="brand"><span class="s">STAR</span> <span class="c">Carnival</span><br>Dinding Tandatangan</h1>
+      <div id="m"></div>
+    </div>
+  </div>
+  <div class="cards">
+    <a class="card" href="display.html"><div class="i">🖥️</div><b>Skrin Utama</b><span>Buka di laptop yang disambung ke projektor / LED.</span></a>
+    <a class="card" href="sign.html"><div class="i">✍️</div><b>Tablet Tetamu</b><span>Buka di setiap tablet/telefon di kaunter tandatangan.</span></a>
+    <a class="card" href="vip.html"><div class="i">⭐</div><b>Tablet VIP</b><span>Untuk VIP di pentas. Hantar = mula perasmian.</span></a>
+  </div>
+  <div class="steps">
+    <h3>Cara guna pada hari majlis</h3>
+    1. Laptop projektor: buka <b>Skrin Utama</b> dan klik sekali (skrin penuh + bunyi).<br>
+    2. Tablet di kaunter: buka <b>Tablet Tetamu</b>. Tetamu sign dan tekan Hantar, tandatangan terus terbang ke skrin.<br>
+    3. Tablet di pentas: buka <b>Tablet VIP</b>. Bila VIP tekan <b>Rasmikan</b>: semua tandatangan membentuk bintang ⭐, kilat, video poster dimainkan, kemudian gambar & tandatangan VIP dipaparkan.<br>
+    4. Di Skrin Utama, tekan <kbd>H</kbd> untuk panel kawalan: <kbd>D</kbd> tandatangan demo, <kbd>R</kbd> reveal manual (backup), <kbd>P</kbd> ulang animasi, <kbd>F</kbd> skrin penuh.<br>
+    5. Sebelum majlis bermula: Panel → <b>Padam SEMUA tandatangan</b> untuk buang data ujian.
+  </div>
+</div>
+<script src="../site-config.js"></script>
+<script src="config.js"></script>
+<script src="sc.js"></script>
+<script>
+  const m=document.getElementById('m');
+  if(SC.mode==='online'){m.textContent='● Online: Firebase disambung';m.style.background='#145c3a'}
+  else{m.textContent='● Mod UJI: tampal firebaseConfig dalam config.js untuk guna banyak peranti';m.style.background='#7a4a12'}
+</script>
+</body>
+</html>

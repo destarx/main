@@ -238,3 +238,12 @@ tool URLs saved in Firestore with that address are rewritten to the current site
   (KURIKULUM) dalam `INITIAL_TOOLS`. Origin sama (destarx.github.io), jadi `openToolPage()` membukanya dalam tab yang sama.
 - `autoAdd: true` pada entri INITIAL_TOOLS: `loadToolsFromFirebase()` menambahnya ke paparan jika katalog Firestore belum ada id itu,
   supaya tool baharu muncul tanpa admin menyimpannya dahulu. Simpan melalui Panel Pentadbir > Edit untuk menukar butirannya.
+
+## STAR Carnival (starcarnival/)
+
+- Dinding tandatangan majlis STAR Carnival (1.12.2026): `sign.html` (tablet tetamu), `vip.html` (VIP, mencetuskan reveal),
+  `display.html` (+ `display.js`, projektor). Reveal: tandatangan membentuk bintang → kilat → `assets/poster.mp4` dengan bunyi → kad VIP
+  (`assets/vip.png`, latar dibuang) + konfeti. Panel kawalan di display: H (panel), D demo, R reveal manual, P ulang, F skrin penuh.
+- Tidak guna `ict-header.js` (aplikasi skrin penuh untuk majlis). Tetapan majlis/VIP dalam `starcarnival/config.js`; Firebase diambil
+  daripada `site-config.js`. `sc.js` = Firestore compat (`starcarnival_sigs`, `starcarnival_state/main`) atau mod uji (localStorage +
+  BroadcastChannel) jika Firebase tiada. Blok rules dalam `firestore.rules` (terbuka tanpa log masuk) — buang selepas majlis.
