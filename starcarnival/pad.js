@@ -17,7 +17,7 @@ class SigPad {
       evs.forEach(ev => this.cur.push(p(ev)));
       this.redraw();
     });
-    const end = () => { this.cur = null; };
+    const end = () => { if (!this.cur) return; this.cur = null; this.onchange && this.onchange(); };
     canvas.addEventListener('pointerup', end);
     canvas.addEventListener('pointercancel', end);
     new ResizeObserver(() => this.resize()).observe(canvas);
