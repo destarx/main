@@ -19,7 +19,7 @@
 
   go.onclick = async () => {
     if (pad.isEmpty()) return;
-    if (VIP && !confirm('Hantar tandatangan dan mulakan perasmian?')) return;
+    if (VIP && !confirm('Hantar tandatangan VIP dan mulakan paparan Selamat Datang?')) return;
     go.disabled = true;
     const img = pad.toPNG(VIP ? 700 : 520, VIP ? 280 : 200);
     const name = nameIn.value.trim().slice(0, 40);

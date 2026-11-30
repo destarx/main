@@ -241,7 +241,7 @@ tool URLs saved in Firestore with that address are rewritten to the current site
 
 ## STAR Carnival (starcarnival/)
 
-- Dinding tandatangan majlis STAR Carnival (1.12.2026): `sign.html` (tablet tetamu), `vip.html` (VIP, mencetuskan reveal),
+- Dinding tandatangan majlis STAR Carnival (1.12.2026): `sign.html` (tablet tetamu), `vip.html` (VIP tiba, mencetuskan reveal "SELAMAT DATANG"),
   `display.html` (+ `display.js`, projektor). Reveal: tandatangan membentuk bintang → kilat → `assets/poster.mp4` dengan bunyi → kad VIP
   (`assets/vip.png`, latar dibuang) + konfeti. Panel kawalan di display: H (panel), D demo, R reveal manual, P ulang, F skrin penuh.
 - Tidak guna `ict-header.js` (aplikasi skrin penuh untuk majlis). Tetapan majlis/VIP dalam `starcarnival/config.js`; Firebase diambil

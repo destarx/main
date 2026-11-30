@@ -25,7 +25,7 @@ Selepas majlis, buang blok itu (atau tukar kepada `if false`).
 - Laptop projektor: buka `display.html` → klik sekali (skrin penuh + bunyi). Pastikan bunyi laptop disambung ke PA.
 - Tekan **H** untuk panel: **D** demo, **R** reveal manual (backup jika tablet VIP bermasalah), **P** ulang animasi, **F** skrin penuh.
 - Sebelum tetamu tiba: Panel → **Padam SEMUA tandatangan** (buang data latihan).
-- Jika skrin di-refresh selepas perasmian, ia terus paparkan kad VIP.
+- Jika skrin di-refresh selepas sambutan VIP, ia terus paparkan kad VIP.
 
 ## Tukar bentuk
 `config.js` → `reveal: { shape: 'text', text: 'SKJB' }` untuk perkataan, atau `shape: 'star'` untuk bintang.
